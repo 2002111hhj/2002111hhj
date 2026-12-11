@@ -1,6 +1,6 @@
-# Hi, I'm Hanjun He
+# Hi, I'm AZU
 
-CS undergrad, now MSc in Resources & Environment (biological nitrogen fixation) at Southwest Minzu University. I build open tools for Solana safety, field research, and developer workflows.
+I build open tools for Solana safety, field research, and developer workflows.
 
 ## Selected work
 
