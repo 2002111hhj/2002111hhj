@@ -2,24 +2,28 @@
 
 ![ML](https://img.shields.io/badge/ML-modeling-2da44e) ![Control](https://img.shields.io/badge/control-MPC-0969da) ![Data](https://img.shields.io/badge/data-science-8250df) ![Web3](https://img.shields.io/badge/Web3-Solana-b08800)
 
-MSc candidate in Resources & Environment (**environmental modeling**), Southwest Minzu University. BSc Computer Science, Southwest Jiaotong University (2024). Independent developer since 2024.
+**ML modeling · control optimization · data science — MPC, risk scoring models, geospatial analytics**
+
+MSc candidate in Resources & Environment (**environmental modeling**), Southwest Minzu University. BSc Computer Science, Southwest Jiaotong University. Independent developer since 2024.
 
 I work where machine learning meets physical systems: learned dynamics, predictive control, and data pipelines that ship — deployed, not demos.
 
 **Site:** https://2002111hhj.github.io/ · **Fiverr:** https://www.fiverr.com/azu_hanjun · **Gumroad:** https://azuhanjun.gumroad.com/
 
-## Selected results
+## Proof, in numbers
 
-| Project | What | Number |
+| Project | Model / method | Result |
 |---|---|---|
-| Smart Buildings predictive HVAC control | Learned thermal dynamics + MPC scheduling, NeurIPS 2026 competition | **991 teams** · tuned baseline **+34.5%** in full-length simulation |
-| MeDiTwin wildfire-ignition prediction | One added climatology variable on a frozen HandoffLSTM | Public score **0.87593** · validation AUPRC **+0.0100** |
+| **Smart Buildings MPC** | Learned thermal dynamics + model predictive control for HVAC, NeurIPS 2026 competition (991 teams) | Control error **0.03792** vs **0.05787** baseline (**−34.5%**) |
+| **MeDiTwin** | Wildfire-ignition modeling — one added climatology variable on a frozen HandoffLSTM | Public score **0.87593** · validation AUPRC **+0.0100** |
+| **SolLens** | Risk scoring model for Solana tokens | **0–100** risk score, live tool with tests |
+| **Token Radar** | On-chain analytics — token launch radar | Live |
+| **Shoreprint** | Shoreline modeling from satellite imagery + NOAA tide data | Tide-verified shoreline stories, shipped live |
 | SiClink BCI reconstruction | Mouse visual-cortex image reconstruction | Entered, $10,000 top-10 prize pool |
 | Statcast feature design | Baseball pitch feature engineering | **7.6M pitches** |
-| SolLens / Lookout / Token Radar | Solana token risk analytics, autonomous pool-patrol agent, launch radar | Live tools with tests |
-| FieldProof / Shoreprint | On-chain observation registry · tide-verified satellite shoreline stories | Shipped live |
+| FieldProof | On-chain observation registry | Shipped live |
 
-## Products (founding pricing)
+## Products
 
 | Bundle | Inside | Price |
 |---|---|---|
