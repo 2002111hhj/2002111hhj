@@ -40,3 +40,9 @@ I work where machine learning meets physical systems: learned dynamics, predicti
 ## Stack
 
 Python · PyTorch · MPC / control optimization · GIS & remote sensing · TypeScript · Solana / Web3 · data pipelines · dashboards
+
+## China / Asia market bridge
+
+Based in China. Beyond ML modeling and control optimization delivery, I can help you explore and promote your product in the China / Asia market: localization feedback, Chinese user behavior insights, competitor and channel research, and hands-on promotion support. Technical delivery plus a local market bridge — win-win.
+
+— AZU
