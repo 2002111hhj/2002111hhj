@@ -4,7 +4,7 @@
 
 **ML modeling · control optimization · data science — MPC, risk scoring models, geospatial analytics**
 
-MSc candidate in Resources & Environment (**environmental modeling**), Southwest Minzu University. BSc Computer Science, Southwest Jiaotong University. Independent developer since 2024.
+**ML modeling and control optimization engineer · environmental modeling researcher.** Background: BSc Computer Science, Southwest Jiaotong University; environmental modeling research, Southwest Minzu University. Independent developer since 2024.
 
 I work where machine learning meets physical systems: learned dynamics, predictive control, and data pipelines that ship — deployed, not demos.
 
@@ -41,8 +41,8 @@ I work where machine learning meets physical systems: learned dynamics, predicti
 
 Python · PyTorch · MPC / control optimization · GIS & remote sensing · TypeScript · Solana / Web3 · data pipelines · dashboards
 
-## China / Asia market bridge
+## China / Asia market bridge for overseas startups
 
-Based in China. Beyond ML modeling and control optimization delivery, I can help you explore and promote your product in the China / Asia market: localization feedback, Chinese user behavior insights, competitor and channel research, and hands-on promotion support. Technical delivery plus a local market bridge — win-win.
+For overseas startups entering China/Asia, I am your local market bridge. Based in China, I help you explore and promote your product in the China / Asia market: localization feedback, Chinese user behavior insights, competitor and channel research, and hands-on promotion support. Technical delivery plus a local market bridge — win-win.
 
 — AZU
